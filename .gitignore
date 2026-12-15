@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.part
+.DS_Store
+Thumbs.db
+
+# Черновики и материалы подготовки к защите
+defense_guide.md
+build_presentation.py
+outputs/report_for_notebooklm.md
+outputs/figures_slides/
+*.tmp

@@ -1,0 +1,29 @@
+﻿image_id,suite,suite_desc,width,height,method,detected,decoded_exact,outcome,latency_ms
+qrcode-2/1.png,qrcode-2,Стандартные реальные фото (камера/экран),404,404,OpenCV,0,0,Missed,40.04439996788278
+qrcode-2/1.png,qrcode-2,Стандартные реальные фото (камера/экран),404,404,WeChatQRCode,1,1,Decoded,11.2068000016734
+qrcode-2/2.png,qrcode-2,Стандартные реальные фото (камера/экран),516,516,OpenCV,1,0,Detected_Only,18.099799985066056
+qrcode-2/2.png,qrcode-2,Стандартные реальные фото (камера/экран),516,516,WeChatQRCode,1,1,Decoded,9.122000017669052
+qrcode-3/01.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,OpenCV,1,1,Decoded,6.381899991538376
+qrcode-3/01.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,WeChatQRCode,1,1,Decoded,2.6886999839916825
+qrcode-3/14.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,OpenCV,1,0,Detected_Only,5.8997999876737595
+qrcode-3/14.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,WeChatQRCode,1,1,Decoded,2.4127999786287546
+qrcode-3/28.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,OpenCV,1,1,Decoded,6.091199989896268
+qrcode-3/28.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,WeChatQRCode,1,1,Decoded,2.0185000030323863
+qrcode-3/42.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,OpenCV,1,1,Decoded,6.23160001123324
+qrcode-3/42.png,qrcode-3,"Средняя сложность (тени, свет, смаз)",240,240,WeChatQRCode,1,1,Decoded,2.662200015038252
+qrcode-4/01.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,OpenCV,1,0,Detected_Only,6.493199965916574
+qrcode-4/01.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,WeChatQRCode,1,1,Decoded,2.405300037935376
+qrcode-4/16.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,OpenCV,1,1,Decoded,6.265000032726675
+qrcode-4/16.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,WeChatQRCode,1,1,Decoded,2.278400002978742
+qrcode-4/32.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,OpenCV,1,0,Detected_Only,6.3575999811291695
+qrcode-4/32.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,WeChatQRCode,1,0,Detected_Only,30.058000003919005
+qrcode-4/48.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,OpenCV,1,0,Detected_Only,5.654599983245134
+qrcode-4/48.png,qrcode-4,"Сложные условия (перспектива, изгиб, блики)",240,240,WeChatQRCode,1,1,Decoded,2.3517999798059464
+qrcode-6/1.png,qrcode-6,Повороты и сложные ракурсы,500,500,OpenCV,1,1,Decoded,8.2230000407435
+qrcode-6/1.png,qrcode-6,Повороты и сложные ракурсы,500,500,WeChatQRCode,1,1,Decoded,4.35450003715232
+qrcode-6/13.png,qrcode-6,Повороты и сложные ракурсы,500,500,OpenCV,1,0,Detected_Only,8.225099998526275
+qrcode-6/13.png,qrcode-6,Повороты и сложные ракурсы,500,500,WeChatQRCode,1,1,Decoded,3.9932000217959285
+qrcode-6/4.png,qrcode-6,Повороты и сложные ракурсы,500,500,OpenCV,1,1,Decoded,8.460799988824874
+qrcode-6/4.png,qrcode-6,Повороты и сложные ракурсы,500,500,WeChatQRCode,1,1,Decoded,4.022000008262694
+qrcode-6/9.png,qrcode-6,Повороты и сложные ракурсы,500,500,OpenCV,1,1,Decoded,8.623500005342066
+qrcode-6/9.png,qrcode-6,Повороты и сложные ракурсы,500,500,WeChatQRCode,1,1,Decoded,18.17200001096353
